@@ -1,0 +1,24 @@
+{
+  "name": "rajith-teja-portfolio",
+  "version": "1.0.0",
+  "description": "Rajith Teja's Portfolio Website",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rajithteja04/Portfolio.git"
+  },
+  "keywords": ["portfolio", "web-design"],
+  "author": "Rajith Teja",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Rajithteja04/Portfolio/issues"
+  },
+  "homepage": "https://github.com/Rajithteja04/Portfolio#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
